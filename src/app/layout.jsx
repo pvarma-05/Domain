@@ -1,12 +1,11 @@
 import "./globals.css";
-import { Plus_Jakarta_Sans } from 'next/font/google';
+import { JetBrains_Mono } from "next/font/google";
 
 // Initialize the font
-const geist = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  display: 'swap',
+const geist = JetBrains_Mono({
+  subsets: ["latin"],
+  display: "swap",
 });
-import { Providers } from "./providers";
 
 export const metadata = {
   title: "Philkhana Sidharth",
@@ -57,24 +56,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <meta
-          name="google-site-verification"
-          content="xwyi6x_2h7pOdce90Uty6fIi6zw5KxNO71sJ0-HgWC4"
-        />
-        <meta charSet="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#000000" />
-        <link rel="icon" href="/favicon.ico" />
-      </head>
+      
       <body>
-        <Providers>
-          <div
-            className={`${geist.className} bg-black`}
-          >
-            {children}
-          </div>
-        </Providers>
+        <div className={`${geist.className} bg-black`}>{children}</div>
       </body>
     </html>
   );

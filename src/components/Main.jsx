@@ -1,56 +1,151 @@
-"use client";
-import Experience from "./Experience";
-import Projects from "./Projects";
-import Miscellaneous from "./Miscellaneous";
-import Links from "./Links";
-
 export default function Main() {
   return (
-    <div className="relative z-20 py-12 px-8 md:px-12 md:pt-12 bg-transparent flex flex-col items-start w-full text-white">
-      <div className="flex lg:flex-row  flex-col justify-between lg:ml-3 lg:mr-7 mb-8 gap-8 h-full">
-        <div className="border border-green-900 bg-gradient-to-br from-green-950/50 to-black p-4 rounded-xl">
-          <div className="flex lg:flex-row flex-col-reverse items-center justify-center lg:justify-between">
-            <div>
-              <h1 className="text-4xl mb-6 md:text-[36px] text-center lg:text-left w-full lg:text-5xl font-semibold">
-                Philkhana Sidharth
-              </h1>
-              <h2 className="mt-4 text-center lg:text-left w-full font-light text-base opacity-60">
-                Full Stack Developer    |    Cloud
-              </h2>
-              <p className="text-md lg:text-base text-center md:text-left text-rose-50 font-normal w-full md:w-[98%] leading-7 my-6 lg:mt-4">
-                I&apos;m a developer who{" "}
-                <span className="text-green-500">loves</span> building and problem
-                solving. My journey started at the age of{" "}
-                <span className="mx-1 underline underline-offset-2 font-medium">
-                  12
-                </span>{" "}
-                with Web and never looked back. From winning multiple{" "}
-                <span className="text-green-500">hackathons</span> to building
-                <span className="text-green-500"> Full Stack</span> apps, I love exploring new avenues.
+    <div className="bg-black min-h-screen w-full flex flex-col">
+      <div className="max-w-4xl w-full mx-auto px-4 sm:px-8 md:px-16 py-16 flex flex-col">
+        <h1 className="text-5xl my-4 font-semibold text-center md:text-left">
+          Philkhana Sidharth
+        </h1>
+        <p className="text-neutral-400 text-center md:text-left">
+          I build infra-heavy systems from scratch — databases, languages, and
+          distributed apps.
+        </p>
+        <div className="h-[1px] bg-neutral-800 w-full my-6"></div>
+
+        <div className="my-8 flex flex-col">
+          <h2 className="text-xl mb-4 font-medium text-neutral-400">
+            Projects
+          </h2>
+          <div className="flex flex-col gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <a
+                href="https://prithvi.psidharth.dev"
+                className="font-semibold decoration-neutral-500 underline underline-offset-4"
+              >
+                Prithvi
+              </a>
+              <p className="text-neutral-400">
+                A key-value database with TTL, LRU cache & WAL, built in
+                <span className="font-medium text-red-500"> Java</span>
               </p>
             </div>
-            <img
-              src="/user.png"
-              alt="User"
-              className="w-32 h-32 lg:w-64 lg:h-64 object-cover rounded-full"
-            />
+            <div className="flex flex-wrap items-center gap-2">
+              <a
+                href="https://ganges.psidharth.dev"
+                className="font-semibold underline-offset-4 decoration-neutral-500 underline"
+              >
+                Ganges
+              </a>
+              <p className="text-neutral-400">
+                My own programming language built in
+                <span className="font-medium text-blue-400"> GoLang</span>
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <a
+                href="https://github.com/psidh/Rooster"
+                className="font-semibold underline-offset-4 decoration-neutral-500 underline"
+              >
+                Rooster
+              </a>
+              <p className="text-neutral-400">
+                S3 Deployment Pipeline for React apps in
+                <span className="font-medium text-yellow-400"> Node.js</span>
+              </p>
+            </div>
           </div>
         </div>
-        <Links />
-      </div>
 
-      <div className="lg:flex hidden">
-        <div className="w-full flex lg:flex-row flex-col gap-y-12  lg:gap-y-0 lg:gap-6 overflow-y-scroll overflow-x-hidden">
-          <Experience />
-          <Projects />
-          <Miscellaneous />
+        {/* Blog */}
+        <div className="my-8 flex flex-col">
+          <h2 className="text-xl mb-4 font-medium text-neutral-400">Blogs</h2>
+          <div className="flex flex-col gap-3">
+            <div>
+              <div className="flex items-center gap-2">
+                <a
+                  href="https://medium.com/@philkhanasidharth14/mastering-java-oop-from-scratch-part-1-99a2c20f413b"
+                  className="font-semibold underline underline-offset-4 decoration-neutral-500"
+                >
+                  Mastering OOPS
+                </a>
+                <p className="text-sm text-neutral-900">•</p>
+                <p className="text-neutral-400 text-sm">July 2025</p>
+              </div>
+              <p className="text-neutral-500 text-sm mt-1">
+                This blog series is your no-fluff guide to{" "}
+                <span className="text-amber-600">
+                  Object-Oriented Programming
+                </span>{" "}
+                in Java.
+              </p>
+            </div>
+
+            <div>
+              <div className="flex items-center gap-2">
+                <a
+                  href="https://blog.psidharth.dev/ganges"
+                  className="font-semibold underline underline-offset-4 decoration-neutral-500"
+                >
+                  Inside the Machine
+                </a>
+                <p className="text-sm text-neutral-900">•</p>
+                <p className="text-neutral-400 text-sm">May 2025</p>
+              </div>
+              <p className="text-neutral-500 text-sm mt-1">
+                Let&apos;s dive into the hidden world inside{" "}
+                <span className="text-green-500">operating systems</span>.
+              </p>
+            </div>
+          </div>
         </div>
-      </div>
-      <div className="lg:hidden flex">
-        <div className="w-full flex lg:flex-row flex-col gap-y-6 p-1 lg:gap-y-0 lg:gap-6 ">
-          <Experience />
-          <Projects />
-          <Miscellaneous />
+
+        {/* Work */}
+        <div className="my-8 flex flex-col">
+          <h2 className="text-xl mb-4 font-medium text-neutral-400">Work</h2>
+          <div className="flex flex-col gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold">Full Stack Intern</span>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
+                Pool Money
+              </p>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="text-neutral-400">Jan - May 2025</p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold">Full Stack Developer</span>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
+                GSSOC
+              </p>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="text-neutral-400">May - June 2024</p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold">React Cloud Intern</span>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
+                Spotmies
+              </p>
+              <p className="text-sm text-neutral-900">•</p>
+              <p className="text-neutral-400">June - July 2024</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Footer */}
+        <div className="font-medium mt-auto flex gap-6 text-blue-300 text-sm justify-center md:justify-start">
+          <a href="https://github.com/psidh" className="hover:text-white">
+            GitHub
+          </a>
+          <a
+            href="https://linkedin.com/in/p-sidharth"
+            className="hover:text-white"
+          >
+            LinkedIn
+          </a>
+          <a href="https://x.com/p_s1dharth" className="hover:text-white">
+            X
+          </a>
         </div>
       </div>
     </div>
