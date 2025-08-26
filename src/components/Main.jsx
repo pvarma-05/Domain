@@ -1,7 +1,7 @@
 export default function Main() {
   return (
     <div className="bg-black min-h-screen w-full flex flex-col">
-      <div className="max-w-4xl w-full mx-auto px-4 sm:px-8 md:px-16 py-16 flex flex-col">
+      <div className="max-w-4xl w-full mx-auto px-10 sm:px-8 md:px-16 py-16 flex flex-col">
         <div className="flex flex-col md:flex-row items-center md:items-center justify-between gap-6">
           <img
             src="/me.jpeg" // <-- replace with your actual image path
