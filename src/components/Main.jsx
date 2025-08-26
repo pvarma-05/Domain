@@ -2,17 +2,26 @@ export default function Main() {
   return (
     <div className="bg-black min-h-screen w-full flex flex-col">
       <div className="max-w-4xl w-full mx-auto px-4 sm:px-8 md:px-16 py-16 flex flex-col">
-        <h1 className="text-5xl my-4 font-semibold text-center md:text-left">
-          Philkhana Sidharth
-        </h1>
-        <p className="text-neutral-400 text-center md:text-left">
-          I build infra-heavy systems from scratch — databases, languages, and
-          distributed apps.
-        </p>
+        <div className="flex flex-col md:flex-row items-center md:items-center justify-between gap-6">
+          <img
+            src="/me.jpeg" // <-- replace with your actual image path
+            alt="Philkhana Sidharth"
+            className="aspect-square h-28 rounded-full border border-neutral-700 object-cover"
+          />
+          <div className="text-center md:text-left">
+            <h1 className="text-4xl my-2 font-medium">Philkhana Sidharth</h1>
+            <p className="text-neutral-500">
+              I build infra-heavy systems from scratch — databases, languages,
+              and distributed apps.
+            </p>
+          </div>
+        </div>
+
         <div className="h-[1px] bg-neutral-800 w-full my-6"></div>
 
+        {/* Projects */}
         <div className="my-8 flex flex-col">
-          <h2 className="text-xl mb-4 font-medium text-neutral-400">
+          <h2 className="text-xl mb-4 font-medium text-neutral-500">
             Projects
           </h2>
           <div className="flex flex-col gap-2">
@@ -23,7 +32,7 @@ export default function Main() {
               >
                 Prithvi
               </a>
-              <p className="text-neutral-400">
+              <p className="text-neutral-500">
                 A key-value database with TTL, LRU cache & WAL, built in
                 <span className="font-medium text-red-500"> Java</span>
               </p>
@@ -35,7 +44,7 @@ export default function Main() {
               >
                 Ganges
               </a>
-              <p className="text-neutral-400">
+              <p className="text-neutral-500">
                 My own programming language built in
                 <span className="font-medium text-blue-400"> GoLang</span>
               </p>
@@ -47,7 +56,7 @@ export default function Main() {
               >
                 Rooster
               </a>
-              <p className="text-neutral-400">
+              <p className="text-neutral-500">
                 S3 Deployment Pipeline for React apps in
                 <span className="font-medium text-yellow-400"> Node.js</span>
               </p>
@@ -57,7 +66,7 @@ export default function Main() {
 
         {/* Blog */}
         <div className="my-8 flex flex-col">
-          <h2 className="text-xl mb-4 font-medium text-neutral-400">Blogs</h2>
+          <h2 className="text-xl mb-4 font-medium text-neutral-500">Blogs</h2>
           <div className="flex flex-col gap-3">
             <div>
               <div className="flex items-center gap-2">
@@ -68,7 +77,7 @@ export default function Main() {
                   Mastering OOPS
                 </a>
                 <p className="text-sm text-neutral-900">•</p>
-                <p className="text-neutral-400 text-sm">July 2025</p>
+                <p className="text-neutral-500 text-sm">July 2025</p>
               </div>
               <p className="text-neutral-500 text-sm mt-1">
                 This blog series is your no-fluff guide to{" "}
@@ -82,13 +91,13 @@ export default function Main() {
             <div>
               <div className="flex items-center gap-2">
                 <a
-                  href="https://blog.psidharth.dev/ganges"
+                  href="https://medium.com/@philkhanasidharth14/inside-the-machine-learning-os-with-vishnu-and-krish-93313cd01834"
                   className="font-semibold underline underline-offset-4 decoration-neutral-500"
                 >
                   Inside the Machine
                 </a>
                 <p className="text-sm text-neutral-900">•</p>
-                <p className="text-neutral-400 text-sm">May 2025</p>
+                <p className="text-neutral-500 text-sm">May 2025</p>
               </div>
               <p className="text-neutral-500 text-sm mt-1">
                 Let&apos;s dive into the hidden world inside{" "}
@@ -100,7 +109,7 @@ export default function Main() {
 
         {/* Work */}
         <div className="my-8 flex flex-col">
-          <h2 className="text-xl mb-4 font-medium text-neutral-400">Work</h2>
+          <h2 className="text-xl mb-4 font-medium text-neutral-500">Work</h2>
           <div className="flex flex-col gap-2">
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-semibold">Full Stack Intern</span>
@@ -109,7 +118,7 @@ export default function Main() {
                 Pool Money
               </p>
               <p className="text-sm text-neutral-900">•</p>
-              <p className="text-neutral-400">Jan - May 2025</p>
+              <p className="text-neutral-500">Jan - May 2025</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-semibold">Full Stack Developer</span>
@@ -118,7 +127,7 @@ export default function Main() {
                 GSSOC
               </p>
               <p className="text-sm text-neutral-900">•</p>
-              <p className="text-neutral-400">May - June 2024</p>
+              <p className="text-neutral-500">May - June 2024</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-semibold">React Cloud Intern</span>
@@ -127,7 +136,7 @@ export default function Main() {
                 Spotmies
               </p>
               <p className="text-sm text-neutral-900">•</p>
-              <p className="text-neutral-400">June - July 2024</p>
+              <p className="text-neutral-500">June - July 2024</p>
             </div>
           </div>
         </div>
