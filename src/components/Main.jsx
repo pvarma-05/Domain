@@ -9,7 +9,7 @@ export default function Main() {
             className="aspect-square h-28 rounded-full border border-neutral-700 object-cover"
           />
           <div className="text-center md:text-left">
-            <h1 className="text-4xl my-2 font-medium">Philkhana Sidharth</h1>
+            <h1 className="text-4xl my-2 font-medium text-white">Philkhana Sidharth</h1>
             <p className="text-neutral-500">
               I build infra-heavy systems from scratch — databases, languages,
               and distributed apps.
@@ -28,7 +28,7 @@ export default function Main() {
             <div className="flex flex-wrap items-center gap-2">
               <a
                 href="https://prithvi.psidharth.dev"
-                className="font-semibold decoration-neutral-500 underline underline-offset-4"
+                className="font-semibold decoration-neutral-500 underline underline-offset-4 text-white"
               >
                 Prithvi
               </a>
@@ -40,7 +40,7 @@ export default function Main() {
             <div className="flex flex-wrap items-center gap-2">
               <a
                 href="https://ganges.psidharth.dev"
-                className="font-semibold underline-offset-4 decoration-neutral-500 underline"
+                className="font-semibold underline-offset-4 decoration-neutral-500 underline text-white"
               >
                 Ganges
               </a>
@@ -52,7 +52,7 @@ export default function Main() {
             <div className="flex flex-wrap items-center gap-2">
               <a
                 href="https://github.com/psidh/Rooster"
-                className="font-semibold underline-offset-4 decoration-neutral-500 underline"
+                className="font-semibold underline-offset-4 decoration-neutral-500 underline text-white"
               >
                 Rooster
               </a>
@@ -72,7 +72,7 @@ export default function Main() {
               <div className="flex items-center gap-2">
                 <a
                   href="https://medium.com/@philkhanasidharth14/mastering-java-oop-from-scratch-part-1-99a2c20f413b"
-                  className="font-semibold underline underline-offset-4 decoration-neutral-500"
+                  className="font-semibold underline underline-offset-4 decoration-neutral-500 text-white"
                 >
                   Mastering OOPS
                 </a>
@@ -92,7 +92,7 @@ export default function Main() {
               <div className="flex items-center gap-2">
                 <a
                   href="https://medium.com/@philkhanasidharth14/inside-the-machine-learning-os-with-vishnu-and-krish-93313cd01834"
-                  className="font-semibold underline underline-offset-4 decoration-neutral-500"
+                  className="font-semibold underline underline-offset-4 decoration-neutral-500 text-white"
                 >
                   Inside the Machine
                 </a>
@@ -112,7 +112,7 @@ export default function Main() {
           <h2 className="text-xl mb-4 font-medium text-neutral-500">Work</h2>
           <div className="flex flex-col gap-2">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-semibold">Full Stack Intern</span>
+              <span className="font-semibold text-white">Full Stack Intern</span>
               <p className="text-sm text-neutral-900">•</p>
               <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
                 Pool Money
@@ -121,7 +121,7 @@ export default function Main() {
               <p className="text-neutral-500">Jan - May 2025</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-semibold">Full Stack Developer</span>
+              <span className="font-semibold text-white">Full Stack Developer</span>
               <p className="text-sm text-neutral-900">•</p>
               <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
                 GSSOC
@@ -130,7 +130,7 @@ export default function Main() {
               <p className="text-neutral-500">May - June 2024</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="font-semibold">React Cloud Intern</span>
+              <span className="font-semibold text-white">React Cloud Intern</span>
               <p className="text-sm text-neutral-900">•</p>
               <p className="underline underline-offset-4 decoration-neutral-500 text-neutral-500">
                 Spotmies
